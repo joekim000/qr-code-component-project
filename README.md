@@ -1,6 +1,6 @@
 # Frontend Mentor - QR code component solution
 
-This is a solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
@@ -13,18 +13,16 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
 
-
 ## Overview
 
 ### Screenshot
 
 ![](./images/screenshot1.png)
 
-
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Repository URL: https://github.com/joekim000/qr-code-component-project
+- Live Site URL: https://joekim000.github.io/qr-code-component-project/
 
 ## My process
 
@@ -40,13 +38,11 @@ My main process was using MDN Learn to study HTML and layout fundamentals alongs
 
 I learned that I am decently familiar with semantic HTML, but have a lot to improve with CSS styling. I am better at figuring out the DOM node tree, while styling is something I need to work on.
 
-
 ### Continued development
 
 My biggest weakness is CSS styling and some of the semantic HTML elements, and I hope to get better at both.
 
 I found I am good at the math behind CSS geometry and hope to use that to iron out my weaknesses with CSS. I also found I am getting better at following the DOM node tree and hope to improve on that front by writing my code more cleanly.
-
 
 ### Useful resources
 
